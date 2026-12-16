@@ -1,0 +1,81 @@
+@use "../variables" as v;
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 240px;
+  height: 100vh;
+  padding: 28px 18px;
+
+  background-color: v.$surface-primary;
+  border-right: 1px solid v.$border-primary;
+
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  // BRAND
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: v.$text-primary;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  &__logo {
+    width: 34px;
+    height: 34px;
+
+    display: grid;
+    place-items: center;
+
+    background-color: v.$accent;
+    color: v.$bg-primary;
+
+    border-radius: 10px;
+    font-weight: 800;
+  }
+
+  // NAVIGATION
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 14px;
+    border-radius: 8px;
+
+    color: v.$text-secondary;
+    text-decoration: none;
+    font-size: 14px;
+
+    transition: all 0.2s ease;
+
+    i {
+      width: 20px;
+      font-size: 17px;
+      text-align: center;
+    }
+
+    &:hover {
+      background-color: v.$surface-secondary;
+      color: v.$text-primary;
+    }
+
+    &--active {
+      background-color: v.$accent-surface;
+      color: v.$accent;
+    }
+  }
+}

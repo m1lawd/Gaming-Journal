@@ -1,0 +1,21 @@
+@use "variables" as v;
+
+body {
+  background-color: v.$bg-primary;
+  color: v.$text-primary;
+}
+
+.sidebar {
+  background-color: v.$surface-primary;
+  border-right: 1px solid v.$border-primary;
+}
+
+.game-card {
+  background-color: v.$surface-secondary;
+  border: 1px solid v.$border-primary;
+}
+
+.button-primary {
+  background-color: v.$accent;
+  color: #111318;
+}
