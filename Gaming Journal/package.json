@@ -1,5 +1,8 @@
 {
   "devDependencies": {
     "sass": "^1.109.0"
+  },
+  "scripts": {
+    "dev": "sass --watch styles/main.scss:style.css"
   }
 }
